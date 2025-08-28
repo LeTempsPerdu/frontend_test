@@ -1,0 +1,19 @@
+{
+  "name": "frontend_test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@picocss/pico": "^2.1.1",
+    "chart.js": "^4.5.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
